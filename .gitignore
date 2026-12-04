@@ -1,0 +1,25 @@
+# Eclipse workspace
+.metadata/
+
+# Java
+*.class
+target/
+
+# IDE files
+.settings/
+.project
+.classpath
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
